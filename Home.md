@@ -45,6 +45,11 @@ Saludos
 Juan Escamilla
 
 
+## Pregunta Semana4 Plática 2
+* ¿ Existen capas de incertidumbres (errores estándard o  intervalos de confianza) para los modelos de datos interpolados?
+* ¿ Que variables escenopoéticas se recomiendan para especies marinas vágiles ?
+
+ 
 
 
 
